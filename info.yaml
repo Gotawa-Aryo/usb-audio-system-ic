@@ -19,8 +19,8 @@ project:
   lvs_config: "lvs_config.json"
   gf_def_ready: true            # data ready for def generation with global foundries' pad frame
   ws_def_ready: true            # data ready for def generation with wafer space pad frame
-  drc_ready: false              # data ready for integration and DRC
-  lvs_ready: false              # data ready for integrated LVS
+  drc_ready: true               # data ready for integration and DRC
+  lvs_ready: true               # data ready for integrated LVS
   export_control: "documents/XLR8_Export_Control_GF_Rev8.2.docx"  # Required export control document
 
 # There are 7 i/o pin types and the associated connections from the user area to the i/o pad cell
@@ -69,6 +69,9 @@ pins:
   # --- ANALOG AND POWER SUPPLY ---
   - name: VSS                   # Ground reference (for both digital and analog)
     io_type: ground             # note: due to a common ground connection, ground pads are generally not needed.
+  - name: DAC_FB_IN_L           # Left-channel Delta-Sigma DAC feedback input to the analog section
+    io_type: analog
+    secondary_esd: false
   - name: AUDIO_OUT_L           # Left-channel analog audio output
     io_type: analog
     secondary_esd: false
@@ -79,8 +82,6 @@ pins:
   - name: SYS_CLK_60M           # Main 60 MHz system clock input
     io_type: input_schmitt
   - name: RESET_N               # Active-low system global reset input
-    io_type: input_cmos
-  - name: DAC_FB_IN_L           # Left-channel Delta-Sigma DAC feedback input to the analog section
     io_type: input_cmos
   # --- DIGITAL OUTPUTS ---
   # These are output-only, but no output-only io_type exists [?]. So these use bidirectional pads instead.
