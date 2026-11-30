@@ -26,5 +26,5 @@
 	"LVS_VERILOG_FILES": [
 		""
 	],
-	"LAYOUT_FILE": "$UPRJ_ROOT/layout/gds/$TOP_LAYOUT.zip"
+	"LAYOUT_FILE": "$UPRJ_ROOT/layout/gds/$TOP_LAYOUT.gds.gz"
 }
