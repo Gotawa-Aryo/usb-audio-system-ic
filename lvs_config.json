@@ -3,7 +3,7 @@
 	"INCLUDE_CONFIGS": [
 		"$LVS_ROOT/tech/$PDK/lvs_config.base.json"
 	],
-	"TOP_SOURCE": "GabunganTotal",
+	"TOP_SOURCE": "Gabungan",
 	"TOP_LAYOUT": "$TOP_SOURCE",
 	"EXTRACT_FLATGLOB": [
 		""
@@ -21,7 +21,7 @@
 		""
 	],
 	"LVS_SPICE_FILES": [
-		""
+		""$UPRJ_ROOT/spice/$TOP_LAYOUT.spice"
 	],
 	"LVS_VERILOG_FILES": [
 		""
