@@ -21,7 +21,7 @@
 		""
 	],
 	"LVS_SPICE_FILES": [
-		""$UPRJ_ROOT/spice/$TOP_LAYOUT.spice"
+		"$UPRJ_ROOT/spice/$TOP_LAYOUT.spice"
 	],
 	"LVS_VERILOG_FILES": [
 		""
