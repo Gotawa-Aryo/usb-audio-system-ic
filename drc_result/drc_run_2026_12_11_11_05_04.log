@@ -1,0 +1,188 @@
+11-Dec-2026 18:05:05 | INFO    | Your Klayout version is: KLayout 0.30.9
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['via3.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['sram_5p0.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['dummy_metal5.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['via4.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['lvs_bjt.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['dummy_metal4.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['dummy_comp.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['poly2.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['hres.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['comp.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['lvpwell.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['via2_split.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['metaltop_30k.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['mim_a.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['nat.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['nat_split.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['metal4.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['guard_ring.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['via3_split.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['drc_bjt.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['metal3.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['esd.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['dualgate.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['contact.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['metal2.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['sram_3p3.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['via2.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['metal5.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['nwell.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['lres.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['via5.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['dnwell_split.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['dummy_exclude.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['nplus.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['geom.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['cup.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['dummy_metal1.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['pres.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['nwell_split.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['via4_split.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['ldnmos.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['ldpmos_split.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['ldpmos.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['mim_b.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['ldnmos_split.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['pplus.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['via1.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['efuse.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['metaltop.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['via1_split.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['metal1_split.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['sab.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['dnwell.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['contact_split.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['dummy_metal2.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['dummy_poly2.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['dummy_metal3.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['mcell.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['metal1.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['lvpwell_split.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['ymtp_mk.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | ## Generating template with for the following rule tables: ['otp_mk.drc']
+11-Dec-2026 18:05:05 | INFO    | ## Your run dir located at: /home/zakie/XLR8/Gabungan_AnalogFlow/drc_out
+11-Dec-2026 18:05:05 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design via3 on cell Gabungan:
+11-Dec-2026 18:05:05 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design sram_5p0 on cell Gabungan:
+11-Dec-2026 18:05:05 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design dummy_metal5 on cell Gabungan:
+11-Dec-2026 18:05:05 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design via4 on cell Gabungan:
+11-Dec-2026 18:05:05 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design lvs_bjt on cell Gabungan:
+11-Dec-2026 18:05:05 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design dummy_metal4 on cell Gabungan:
+11-Dec-2026 18:05:05 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design dummy_comp on cell Gabungan:
+11-Dec-2026 18:05:05 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design poly2 on cell Gabungan:
+11-Dec-2026 18:05:32 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design hres on cell Gabungan:
+11-Dec-2026 18:05:32 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design comp on cell Gabungan:
+11-Dec-2026 18:05:33 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design lvpwell on cell Gabungan:
+11-Dec-2026 18:05:33 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design via2_split on cell Gabungan:
+11-Dec-2026 18:05:35 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design metaltop_30k on cell Gabungan:
+11-Dec-2026 18:05:36 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design mim_a on cell Gabungan:
+11-Dec-2026 18:05:42 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design nat on cell Gabungan:
+11-Dec-2026 18:05:45 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design nat_split on cell Gabungan:
+11-Dec-2026 18:05:59 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design metal4 on cell Gabungan:
+11-Dec-2026 18:06:02 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design guard_ring on cell Gabungan:
+11-Dec-2026 18:06:04 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design via3_split on cell Gabungan:
+11-Dec-2026 18:06:09 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design drc_bjt on cell Gabungan:
+11-Dec-2026 18:06:11 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design metal3 on cell Gabungan:
+11-Dec-2026 18:06:16 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design esd on cell Gabungan:
+11-Dec-2026 18:06:18 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design dualgate on cell Gabungan:
+11-Dec-2026 18:06:26 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design contact on cell Gabungan:
+11-Dec-2026 18:06:26 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design metal2 on cell Gabungan:
+11-Dec-2026 18:06:28 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design sram_3p3 on cell Gabungan:
+11-Dec-2026 18:06:29 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design via2 on cell Gabungan:
+11-Dec-2026 18:06:35 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design metal5 on cell Gabungan:
+11-Dec-2026 18:06:37 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design nwell on cell Gabungan:
+11-Dec-2026 18:06:52 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design lres on cell Gabungan:
+11-Dec-2026 18:06:55 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design via5 on cell Gabungan:
+11-Dec-2026 18:06:58 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design dnwell_split on cell Gabungan:
+11-Dec-2026 18:06:59 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design dummy_exclude on cell Gabungan:
+11-Dec-2026 18:07:01 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design nplus on cell Gabungan:
+11-Dec-2026 18:07:08 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design geom on cell Gabungan:
+11-Dec-2026 18:07:13 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design cup on cell Gabungan:
+11-Dec-2026 18:07:21 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design dummy_metal1 on cell Gabungan:
+11-Dec-2026 18:07:22 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design pres on cell Gabungan:
+11-Dec-2026 18:07:24 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design nwell_split on cell Gabungan:
+11-Dec-2026 18:07:25 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design via4_split on cell Gabungan:
+11-Dec-2026 18:07:38 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design ldnmos on cell Gabungan:
+11-Dec-2026 18:07:38 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design ldpmos_split on cell Gabungan:
+11-Dec-2026 18:07:39 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design ldpmos on cell Gabungan:
+11-Dec-2026 18:07:47 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design mim_b on cell Gabungan:
+11-Dec-2026 18:07:50 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design ldnmos_split on cell Gabungan:
+11-Dec-2026 18:07:52 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design pplus on cell Gabungan:
+11-Dec-2026 18:07:52 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design via1 on cell Gabungan:
+11-Dec-2026 18:07:55 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design efuse on cell Gabungan:
+11-Dec-2026 18:08:04 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design metaltop on cell Gabungan:
+11-Dec-2026 18:08:16 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design via1_split on cell Gabungan:
+11-Dec-2026 18:08:25 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design metal1_split on cell Gabungan:
+11-Dec-2026 18:08:29 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design sab on cell Gabungan:
+11-Dec-2026 18:08:32 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design dnwell on cell Gabungan:
+11-Dec-2026 18:08:37 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design contact_split on cell Gabungan:
+11-Dec-2026 18:08:38 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design dummy_metal2 on cell Gabungan:
+11-Dec-2026 18:08:42 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design dummy_poly2 on cell Gabungan:
+11-Dec-2026 18:08:47 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design dummy_metal3 on cell Gabungan:
+11-Dec-2026 18:08:47 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design mcell on cell Gabungan:
+11-Dec-2026 18:09:05 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design metal1 on cell Gabungan:
+11-Dec-2026 18:09:09 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design lvpwell_split on cell Gabungan:
+11-Dec-2026 18:09:09 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design ymtp_mk on cell Gabungan:
+11-Dec-2026 18:09:15 | INFO    | Running Global Foundries 180nm MCU /home/zakie/XLR8/Gabungan_AnalogFlow/Gabungan.gds checks on design otp_mk on cell Gabungan:
+11-Dec-2026 18:44:44 | INFO    | Klayout DRC run is clean. GDS has no DRC violations.
