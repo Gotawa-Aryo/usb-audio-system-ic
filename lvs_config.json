@@ -21,10 +21,11 @@
 		""
 	],
 	"LVS_SPICE_FILES": [
-		"$UPRJ_ROOT/spice/$TOP_LAYOUT.spice"
+		"$UPRJ_ROOT/spice/$TOP_LAYOUT.spice",
+		"$UPRJ_ROOT/spice/SallenKey2.spice"
 	],
 	"LVS_VERILOG_FILES": [
-		""
+		"$UPRJ_ROOT/pnl/ic_top_usb_audio.pnl.v"
 	],
 	"LAYOUT_FILE": "$UPRJ_ROOT/layout/gds/$TOP_LAYOUT.gds.gz"
 }
