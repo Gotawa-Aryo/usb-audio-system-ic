@@ -1,0 +1,109 @@
+** sch_path: /home/zakie/XLR8/Analog_2/SallenKey_Schematic/SallenKey2.sch
+.subckt SallenKey2 VIN VDD VSS VOUT
+*.iopin VIN
+*.iopin VDD
+*.iopin VSS
+*.iopin VOUT
+XR1 VIN tengah VDD ppolyf_u_1k r_width=1e-6 r_length=300e-6
+XC1 VOUT tengah cap_mim_2f0fF c_width=62.51e-6 c_length=125.02e-6
+x1 VDD VSS VOUT VOUT vp BetAmp
+XR2 tengah vp VDD ppolyf_u_1k r_width=1e-6 r_length=300e-6
+XC2 VSS vp cap_mim_2f0fF c_width=88.4e-6 c_length=88.4e-6
+XC3 VOUT tengah cap_mim_2f0fF c_width=62.51e-6 c_length=125.02e-6
+.ends
+
+* expanding   symbol:  BetAmp.sym # of pins=5
+** sym_path: /home/zakie/XLR8/Analog_2/SallenKey_Schematic/BetAmp.sym
+** sch_path: /home/zakie/XLR8/Analog_2/SallenKey_Schematic/BetAmp.sch
+.subckt BetAmp VDD VSS VOUT VM VP
+*.iopin VDD
+*.iopin VSS
+*.iopin VOUT
+*.iopin VM
+*.iopin VP
+x1 VDD VSS net1 BetaMultiplier
+x2 VDD VOUT VM VP VSS net1 OpAmpTotal
+.ends
+
+
+* expanding   symbol:  BetaMultiplier.sym # of pins=3
+** sym_path: /home/zakie/XLR8/Analog_2/SallenKey_Schematic/BetaMultiplier.sym
+** sch_path: /home/zakie/XLR8/Analog_2/SallenKey_Schematic/BetaMultiplier.sch
+.subckt BetaMultiplier VDD VSS VBIAS
+*.iopin VDD
+*.iopin VSS
+*.iopin VBIAS
+XM3 net2 net2 VDD VDD pfet_05v0 L=3u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
+XM4 net1 net1 net2 VDD pfet_05v0 L=3u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
+XM5 net3 net3 net1 VDD pfet_05v0 L=3u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
+XM6 net4 net3 VBIAS VSS nfet_05v0 L=0.7u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
+XM7 net3 VBIAS VSS VSS nfet_05v0 L=9u W=1u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
+XM1 net5 net4 VDD VDD pfet_05v0 L=1.45u W=7.8u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
+XM2 VBIAS net4 VDD VDD pfet_05v0 L=1.45u W=7.8u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
+XM8 VBIAS VBIAS VSS VSS nfet_05v0 L=1.45u W=5.2u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
+XC1 VBIAS VSS cap_mim_2f0fF c_width=20e-6 c_length=20e-6
+XM9 net5 net5 net7 VSS nfet_05v0 L=1.45u W=5.2u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=4
+XC2 VDD net4 cap_mim_2f0fF c_width=20e-6 c_length=20e-6
+XR1 VSS net7 VDD ppolyf_u_1k r_width=1e-6 r_length=11.3e-6
+XM10 net4 net6 VDD VDD pfet_05v0 L=1.45u W=8.2u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
+XM11 net6 net5 VSS VSS nfet_05v0 L=1.45u W=4.8u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
+XM12 VSS VBIAS net4 VSS nfet_05v0 L=1.45u W=4.8u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
+XM13 net6 net6 VDD VDD pfet_05v0 L=1.45u W=8.2u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
+.ends
+
+
+* expanding   symbol:  OpAmpTotal.sym # of pins=6
+** sym_path: /home/zakie/XLR8/Analog_2/SallenKey_Schematic/OpAmpTotal.sym
+** sch_path: /home/zakie/XLR8/Analog_2/SallenKey_Schematic/OpAmpTotal.sch
+.subckt OpAmpTotal VDD VOUT VM VP VSS VBIAS
+*.iopin VP
+*.iopin VBIAS
+*.iopin VM
+*.iopin VDD
+*.iopin VSS
+*.iopin VOUT
+XM1 net1 VM net5 VSS nfet_05v0 L=0.70u W=5.4u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=8
+XM3 net2 VP net5 VSS nfet_05v0 L=0.70u W=5.4u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=8
+XM4 net3 net1 VDD VDD pfet_05v0 L=0.50u W=4u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=20
+XM2 net1 net1 net3 VDD pfet_05v0 L=0.50u W=4u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=20
+XM5 net4 net1 VDD VDD pfet_05v0 L=0.50u W=4u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=20
+XM6 net2 net1 net4 VDD pfet_05v0 L=0.50u W=4u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=20
+XM7 net5 VBIAS VSS VSS nfet_05v0 L=1.45u W=5.2u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=13
+X1 net4 net7 cap_mim_2f0fF c_width=50e-6 c_length=25e-6
+XM8 net9 net2 net7 VDD pfet_05v0 L=0.50u W=5.2u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=37
+XM9 net8 VBIAS VSS VSS nfet_05v0 L=1.45u W=5.2u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=16
+XM10 VDD net2 net9 VDD pfet_05v0 L=0.50u W=5.2u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=37
+XM11 net6 net7 net7 net6 nfet_05v0 L=0.7u W=5.4u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=2
+XM12 net8 net8 net6 net6 pfet_05v0 L=0.50u W=5u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=5
+XM13 VOUT net7 VDD VOUT nfet_05v0 L=0.7u W=65u nf=13 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=62
+XM14 VSS net8 VOUT VOUT pfet_05v0 L=0.50u W=60u nf=12 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=157
+.ends
+
+.end
