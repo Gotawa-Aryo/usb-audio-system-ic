@@ -2,7 +2,7 @@
 <report-database>
  <description>DRC Run Report at</description>
  <original-file/>
- <generator>drc: script='/home/zakie/XLR8/GabunganFrame/drc_out/mim_a.drc'</generator>
+ <generator>drc: script='/home/zakie/XLR8/GabunganFrame_Proper/submit/drc_out/mim_a.drc'</generator>
  <top-cell>GabunganFrame</top-cell>
  <tags>
  </tags>
