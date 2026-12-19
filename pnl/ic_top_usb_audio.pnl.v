@@ -11520,7 +11520,7 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_19 (.I(net761),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_19 (.I(net665),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
@@ -11530,22 +11530,22 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_20 (.I(net770),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_20 (.I(net665),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_21 (.I(net770),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_21 (.I(net665),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_22 (.I(net841),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_22 (.I(net684),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_23 (.I(net841),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_23 (.I(net770),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
@@ -11555,27 +11555,27 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_25 (.I(net841),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_25 (.I(net899),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_26 (.I(net873),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_26 (.I(net924),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_27 (.I(net873),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_27 (.I(net946),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_28 (.I(net899),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_28 (.I(net960),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_29 (.I(net945),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_29 (.I(net1449),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
@@ -11585,32 +11585,27 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_30 (.I(net946),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_30 (.I(net3),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_31 (.I(net962),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_31 (.I(net3),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_32 (.I(net1449),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_32 (.I(net3),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_33 (.I(net1617),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_33 (.I(net946),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_34 (.I(net945),
-    .VDD(VDD),
-    .VNW(VDD),
-    .VPW(VSS),
-    .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_35 (.I(net946),
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_34 (.I(net946),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
@@ -11641,6 +11636,16 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VPW(VSS),
     .VSS(VSS));
  gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_9 (.I(_05776_),
+    .VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_input1_I (.I(RESET_N),
+    .VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__antenna ANTENNA_input2_I (.I(SYS_CLK_60M),
     .VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
@@ -29809,10 +29814,6 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_64 FILLER_19_2 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(VSS),
-    .VSS(VSS));
  gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_19_2000 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
@@ -29969,6 +29970,10 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_64 FILLER_19_4 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
  gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_19_407 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
@@ -30025,7 +30030,7 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_19_66 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_19_68 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -33529,11 +33534,11 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_24_1945 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_24_1943 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_24_1953 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_24_1951 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -41149,11 +41154,7 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_35_1375 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(VSS),
-    .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_35_1379 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_35_1375 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -41161,7 +41162,7 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_35_1381 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_35_1383 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -41897,11 +41898,15 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_36_1607 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_36_1605 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_36_1615 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_36_1613 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_36_1617 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -42757,23 +42762,11 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_37_2172 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_16 FILLER_37_2172 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_37_2174 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(VSS),
-    .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_37_2177 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(VSS),
-    .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_37_2185 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(VSS),
-    .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_37_2189 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_37_2188 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -43321,7 +43314,7 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_38_1577 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_38_1579 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -49301,7 +49294,11 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_46_506 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_46_506 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_46_508 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -50105,15 +50102,15 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_48_1227 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(VSS),
-    .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_48_1229 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_48_1227 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
  gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_48_123 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_48_1231 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -50802,10 +50799,6 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VPW(VSS),
     .VSS(VSS));
  gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_49_1424 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(VSS),
-    .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_49_1460 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -51617,7 +51610,7 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_32 FILLER_4_2 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_4_20 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -51689,11 +51682,19 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_4_28 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
  gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_4_311 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
  gf180mcu_fd_sc_mcu7t5v0__fillcap_64 FILLER_4_317 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_4_32 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -51710,6 +51711,10 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VPW(VSS),
     .VSS(VSS));
  gf180mcu_fd_sc_mcu7t5v0__fillcap_64 FILLER_4_387 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_16 FILLER_4_4 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -52041,7 +52046,11 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_50_1857 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_50_1857 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_50_1859 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -53317,10 +53326,6 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_16 FILLER_52_18 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(VSS),
-    .VSS(VSS));
  gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_52_1832 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
@@ -53385,7 +53390,11 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_52_2 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_52_2 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_52_20 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -53545,11 +53554,19 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_52_28 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
  gf180mcu_fd_sc_mcu7t5v0__fillcap_16 FILLER_52_286 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
  gf180mcu_fd_sc_mcu7t5v0__fillcap_32 FILLER_52_317 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_52_32 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -53842,6 +53859,10 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VPW(VSS),
     .VSS(VSS));
  gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_53_1425 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_53_1452 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -55362,10 +55383,6 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VPW(VSS),
     .VSS(VSS));
  gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_55_2202 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(VSS),
-    .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_55_2238 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -60453,7 +60470,7 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_62_1765 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_62_1765 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -64757,7 +64774,7 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_69_1402 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_69_1404 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -66129,7 +66146,11 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_70_1780 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_70_1778 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_70_1782 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -71321,10 +71342,6 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_78_1577 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(VSS),
-    .VSS(VSS));
  gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_78_1608 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
@@ -73381,7 +73398,7 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_80_1972 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_80_1972 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -74697,15 +74714,11 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_82_1973 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_82_1973 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_82_1976 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(VSS),
-    .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_82_1984 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_82_1981 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -76121,10 +76134,6 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_84_1862 (.VDD(VDD),
-    .VNW(VDD),
-    .VPW(VSS),
-    .VSS(VSS));
  gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_84_1869 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
@@ -77409,11 +77418,11 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_86_1927 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_86_1927 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_86_1931 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_86_1929 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
@@ -87173,15 +87182,31 @@ module ic_top_usb_audio (DAC_MOD_OUT_L,
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_32 FILLER_9_926 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_16 FILLER_9_926 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_9_958 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_9_942 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
- gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_9_962 (.VDD(VDD),
+ gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_9_946 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_8 FILLER_9_949 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fillcap_4 FILLER_9_957 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fill_2 FILLER_9_961 (.VDD(VDD),
+    .VNW(VDD),
+    .VPW(VSS),
+    .VSS(VSS));
+ gf180mcu_fd_sc_mcu7t5v0__fill_1 FILLER_9_963 (.VDD(VDD),
     .VNW(VDD),
     .VPW(VSS),
     .VSS(VSS));
